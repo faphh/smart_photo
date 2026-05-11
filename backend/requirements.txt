@@ -1,0 +1,24 @@
+# Backend core
+fastapi>=0.115
+uvicorn[standard]>=0.34
+sqlalchemy[asyncio]>=2.0
+asyncpg>=0.30
+alembic>=1.14
+pydantic>=2.10
+pydantic-settings>=2.7
+python-multipart>=0.0.18
+httpx>=0.28
+
+# Auth
+passlib[bcrypt]>=1.7
+PyJWT>=2.10
+
+# Image processing
+pillow>=11.0
+opencv-python-headless>=4.10
+rembg>=2.0
+
+# Testing
+pytest>=8.3
+pytest-asyncio>=0.24
+aiosqlite>=0.20
